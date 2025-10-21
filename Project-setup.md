@@ -2,14 +2,15 @@
 
 If you want to install your project locally to test it before deploying to Vercel, you can follow these steps:
 
-1. **Clone the repository:**
+### 1. **Clone the repository**
 
 ```bash
 git clone https://github.com/v0idsh/pingthing.git
 cd pingthing
 ```
 
-2. **Install dependencies:**
+### 2. **Install dependencies:**
+
 ```bash
 # Using pnpm (recommended)
 pnpm install
@@ -21,13 +22,35 @@ npm install
 yarn install
 ```
 
-3. **Set up environment variables:**
-```bash
-cp .env.example .env.local
-# Edit .env.local with your actual values
+### 3. **Set up environment variables:**
+
+Duplicate the [**.env.example**](https://github.com/v0idsh/pingthing/blob/main/.env.example) file with `cp .env.example .env.local` and populate it with your secrets.
+
+You can find the location of each in the Wiki section corresponding to each platform: Discord Dev Portal, QStash, and Supabase.
+
+```dotenv
+# Grab from the Discord Dev Portal
+DISCORD_PUBLIC_KEY=
+DISCORD_APP_ID=
+DISCORD_BOT_TOKEN=
+DISCORD_DEFAULT_TZ=Europe/Madrid # change to your default Timezone
+
+# Grab from your QStash
+QSTASH_URL=https://qstash.upstash.io
+QSTASH_TOKEN=
+QSTASH_CURRENT_SIGNING_KEY=
+QSTASH_NEXT_SIGNING_KEY=
+
+# Grab from the Supabase Project Settings
+SUPABASE_URL=
+SUPABASE_SERVICE_ROLE_KEY=
+
+# Create a strong password for your dashboard
+ADMIN_PASSWORD=
 ```
 
-4. **Run the development server:**
+
+### 4. **Run the development server:**
 ```bash
 pnpm dev
 
