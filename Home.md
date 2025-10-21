@@ -16,7 +16,7 @@ Here you can find guides on how to install and how to customize the discord bot.
 
 *How to install the project locally, test it and deploy it online.*
 
-1. Requirements
+1. [**Requirements**](https://github.com/v0idsh/pingthing/wiki/Requirements)
 2. Discord bot setup
 3. Supabase setup
 4. Project setup & testing locally
