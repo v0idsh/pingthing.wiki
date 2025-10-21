@@ -13,21 +13,6 @@ In this page, you can edit the App's name, description, tags and icon. This is h
 </a>
 </div>
 
-> [!IMPORTANT]
-> Whenever you first deploy on Vercel, you'll need to add your **Interactions Endpoint URL** to this page so your app and discord can communicate.
-
-```ini
-# You'll have your URL once you have deployed on Vercel for the first time.
-# The link is your app link on Vercel + "/api/interactions"
-# It will look something similar to this:
-https://your-project-name.vercel.app/api/interactions
-```
-<div>
-<img alt="Interactions Endpoint URL" src="https://github.com/user-attachments/assets/4766661a-8419-4fb9-bbc9-d3ca4d5d53b2" />
-</div>
-
-> *Check [→ Vercel → Update Discord Interactions Endpoint](https://github.com/v0idsh/pingthing/wiki/Vercel#update-discord-interactions-endpoint) for more*
-
 ## Bot page
 
 Inside of the `Bot` tab you can change the main settings of your bot. Here you can change the bot name, and give it some drip. You can use the provided [**icon**](https://github.com/v0idsh/pingthing/blob/main/app/icon@500px.png) and [**banner**](https://github.com/v0idsh/pingthing/blob/main/app/banner@680x240.png) images inside of `./app`, or make your own with the dimensions specified by Discord.
