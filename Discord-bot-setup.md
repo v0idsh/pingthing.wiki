@@ -83,7 +83,7 @@ In order to do that, we need to set the _**scopes**_ and select the necessary _*
 > [!IMPORTANT]
 > At the bottom, you'll see the URL. **This is the bot invite link.** Open it in your browser, select your server name, and click **Authorize**.
 
-## Environment Variables
+## Environment variables
 
 Collect all your Discord environment variables and write them into your local `.env` file.
 
