@@ -1,6 +1,6 @@
 UpStash setup is pretty straightforward. Just create your account, or log in with GitHub, and grab the environment variables for your project.
 
-## Environment variables
+## Environment Variables
 
 Navigate to the `QStash tab` in your UpStash dashboard and scroll down to the `Quickstart` section. Grab the environment variables and paste them into your local `.env` file.
 
