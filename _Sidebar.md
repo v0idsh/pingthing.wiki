@@ -1,3 +1,5 @@
+# Home
+
 # Installation
 
 1. [Requirements](https://github.com/v0idsh/pingthing/wiki/Requirements)
