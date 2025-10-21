@@ -49,8 +49,15 @@ SUPABASE_SERVICE_ROLE_KEY=
 ADMIN_PASSWORD=
 ```
 
+### 4. **Register Discord commands:**
 
-### 4. **Run the development server:**
+Register the Discord bots slash commands by running the following code before building and deploying. This is a one-time run you'll need to do in order to register the commands with Discord.
+```bash
+npx tsx scripts/setup.ts
+```
+
+### 5. **Run the development server:**
+You can run the server locally to test it before deploying to Vercel.
 ```bash
 pnpm dev
 
