@@ -1,7 +1,7 @@
 The bot allows you to create reminders that will be sent in a specific channel in your server.
 
 ## Creating reminders
-To create a reminder, run `/remind create` and attach the following parameters:
+To create a reminder, run `/ping create` and attach the following parameters:
 
 - `when` *(required)*: When to send the reminder
     - Format: ISO or `yyyy-mm-dd hh:mm`
@@ -12,11 +12,11 @@ To create a reminder, run `/remind create` and attach the following parameters:
 
 Example:
 ```
-/remind create when:2025-10-22 20:00 repeat:daily message:Work out before going to bed! channel:#general
+/ping create when:2025-10-22 20:00 repeat:daily message:Work out before going to bed! channel:#general
 ```
 
 ## List reminders
-To list all active reminders in the current server, run `/remind list`.
+To list all active reminders in the current server, run `/ping list`.
 
 This command will list the active reminders together with their details:
 - Reminder message
@@ -26,7 +26,7 @@ This command will list the active reminders together with their details:
 - Reminder ID
 
 ## Delete reminders
-To delete a reminder, run `/remind delete` followed by its specific ID. You can get its ID from the list output.
+To delete a reminder, run `/ping delete` followed by its specific ID. You can get its ID from the list output.
 
 ## Customizing slash commands
 You can customize the slash commands however you want to before deploying the server.
