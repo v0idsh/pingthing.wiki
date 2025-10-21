@@ -23,3 +23,5 @@ https://your-project-name.vercel.app/api/interactions
 ```
 
 <img src="https://github.com/user-attachments/assets/450fb6e4-7e96-4862-a855-3ba20c1a6f06" />
+
+> *Check [→ Discord bot setup → General Information page](https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup#general-information-page) for more*
