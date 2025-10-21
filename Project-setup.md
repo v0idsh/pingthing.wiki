@@ -26,7 +26,7 @@ yarn install
 
 Duplicate the [**.env.example**](https://github.com/v0idsh/pingthing/blob/main/.env.example) file with `cp .env.example .env.local` and populate it with your secrets.
 
-You can find the location of each in the Wiki section corresponding to each platform: Discord Dev Portal, QStash, and Supabase.
+You can find the location of each in the Wiki section corresponding to each platform: [**Discord Dev Portal**](https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup#environment-variables), [**QStash**](https://github.com/v0idsh/pingthing/wiki/QStash-setup#environment-variables), and [**Supabase**](https://github.com/v0idsh/pingthing/wiki/Supabase-setup#environment-variables).
 
 ```dotenv
 # Grab from the Discord Dev Portal
