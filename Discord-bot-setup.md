@@ -1,31 +1,97 @@
+## Creating the bot
+
 1. Go to the [**Discord Dev Portal**](https://discord.com/developers/applications) and login with your Discord account
-2. Create `New Application` 
-<div padding-left="1000">
-<img width="400" src="https://github.com/user-attachments/assets/edc7f06a-230d-4a3d-aeb0-0e9d7a63b9fb">
+2. Create `New Application` and give your app a name.
+
+## General Information page
+
+In this page, you can edit the App's name, description, tags and icon. This is how your App will appear when people try to add it to their servers, or in the App Store.
+
+<div align="center">
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/06e13038-f3e6-4407-8172-3e8522077c81">
+<img alt="App ID and Public Key" width="500" src="https://github.com/user-attachments/assets/06e13038-f3e6-4407-8172-3e8522077c81" />
+</a>
 </div>
 
-3. Inside of the `Bot` tab -> Leave **Server Members Intent** and **Message Content Intent** unchecked!
-4. Check the following scopes in `OAuth -> URL Generator`
-    - [x] **bot**
-    - [x] **applications.command**
-5. Check the following permissions in `OAuth -> URL Generator`
-    - [x] **Send Messages**
-    - [x] **Embed Links**
-    - [x] **Attach Files**
-    - [x] **Read Message History**
-    - [x] **Use Slash Commands**
+> [!NOTE]
+> Take note of the **Application ID** and the **Public Key** for your `.env` file.
 
-    At the bottom you'll see a URL. **This is the bot invite link.** Open it in your browser, select your server name, and click 
-    **Authorize**.
-5. Copy all the needed tokens and add them to Vercel or your `.env` file.
-    ```ini
-        DISCORD_PUBLIC_KEY= # you'll find it in the General Information page
-        DISCORD_APP_ID= # you'll find it in the General Information page
-        DISCORD_BOT_TOKEN= # you'll find it in the Bot page
-    ```
-6. Add the API interactions link under `General Information -> Interactions Endpoint URL` *(once you have deployed to Vercel for the first time)*
-    ```
-    # You'll have your URL once you have deployed on Vercel for the first time.
-    # The link is your deployment link + "/api/interactions"
-    https://yourappname-alpha.vercel.app/api/interactions
-    ```
+
+
+
+Whenever you first deploy on Vercel, you'll need to add your **Interactions Endpoint URL** to this page so your Vercel app and discord can communicate.
+
+```ini
+# You'll have your URL once you have deployed on Vercel for the first time.
+# The link is your app link on Vercel + "/api/interactions"
+# It will look something similar to this:
+https://yourappname-alpha.vercel.app/api/interactions
+```
+
+<div>
+<img alt="Interactions Endpoint URL" src="https://github.com/user-attachments/assets/4766661a-8419-4fb9-bbc9-d3ca4d5d53b2" />
+</div>
+
+
+## Bot page
+
+Inside of the `Bot` tab you can change the main settings of your bot. Here you can change the bot name, and give it some drip. You can use the provided [**icon**](https://github.com/v0idsh/pingthing/blob/main/app/icon@500px.png) and [**banner**](https://github.com/v0idsh/pingthing/blob/main/app/banner@680x240.png) images inside of `./app`, or make your own with the dimensions specified by Discord.
+
+> [!IMPORTANT]
+> *Make sure to leave **Server Members Intent** and **Message Content Intent** unchecked!*
+
+<div align="center">
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/2930b2cb-7685-4424-a29d-6eb53abb6bcb">
+<img alt="Setting up the bot in the Bot page" width="500" src="https://github.com/user-attachments/assets/2930b2cb-7685-4424-a29d-6eb53abb6bcb" />
+</a>
+</div>
+
+> [!NOTE]
+> Save your **Bot Token** and paste it into your `.env` file as the `DISCORD_BOT_TOKEN`. Click on **Reset Token** if you don't see it.
+
+<div align="center">
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/0f8c2e92-0d2d-4e44-acf6-bc3b22b8aace">
+<img alt="Bot Token" width="500" src="https://github.com/user-attachments/assets/0f8c2e92-0d2d-4e44-acf6-bc3b22b8aace" />
+</a>
+</div>
+
+## OAuth page
+
+Inside this page, we will be generating the _**bot invite URL**_ and inviting it into our server.
+
+In order to do that, we need to set the _**scopes**_ and select the necessary _**permissions**_ for the bot. Since it's a minimal reminder bot, we also need minimal permissions. Copy the list of scopes and permissions below.
+
+> **SCOPES**
+- [x] **bot**
+- [x] **applications.command**
+
+> **PERMISSIONS**
+- [x] **Send Messages**
+- [x] **Embed Links**
+- [x] **Attach Files**
+- [x] **Read Message History**
+- [x] **Use Slash Commands**
+
+<div  align="center">
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/f0929903-d163-4f2a-919c-428869de7c57">
+<img alt="Scopes, Permissions and URL" width="500" src="https://github.com/user-attachments/assets/f0929903-d163-4f2a-919c-428869de7c57" />
+</a>
+</div>
+
+> [!IMPORTANT]
+> At the bottom, you'll see the URL. **This is the bot invite link.** Open it in your browser, select your server name, and click **Authorize**.
+
+## Environment Variables
+
+Collect all your Discord environment variables and write them into your `.env` file.
+```ini
+# Copy the Public Key from the General Information page
+DISCORD_PUBLIC_KEY=
+# Copy the Application ID from the General Information page
+DISCORD_APP_ID=
+# Copy the Bot Token from the Bot page
+DISCORD_BOT_TOKEN=
+# Set your default Timezone here
+DISCORD_DEFAULT_TZ=Europe/Madrid # this is the default Timezone I'm using in my case
+```
+
