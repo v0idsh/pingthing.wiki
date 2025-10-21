@@ -14,18 +14,13 @@
 - Slash commands
 
 <details>
-  <summary>Click me</summary>
-  
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
-
-  ### Some Javascript
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+<summary><h2>Installation</h2></summary>
+<b><a href=""></a></b>
+<br>
+<b>1. <a href="https://github.com/v0idsh/pingthing/wiki/Requirements">Requirements</a></b>
+<br>
+<b>2. <a href="https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup"></a>Discord bot setup</b>
+<br>
+<b>3. <a href="">Supabase setup</a></b>
+<br>
 </details>
