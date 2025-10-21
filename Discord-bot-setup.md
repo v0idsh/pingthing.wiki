@@ -8,8 +8,8 @@
 In this page, you can edit the App's name, description, tags and icon. This is how your App will appear when people try to add it to their servers, or in the App Store.
 
 <div align="center">
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/06e13038-f3e6-4407-8172-3e8522077c81">
-<img alt="App ID and Public Key" width="500" src="https://github.com/user-attachments/assets/06e13038-f3e6-4407-8172-3e8522077c81" />
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/1207f60e-7c96-4fcf-a20e-a3411380d53a">
+<img alt="App ID and Public Key" width="500" src="https://github.com/user-attachments/assets/1207f60e-7c96-4fcf-a20e-a3411380d53a" />
 </a>
 </div>
 
