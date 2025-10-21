@@ -16,15 +16,16 @@ Here you can find guides on how to install and how to customize the discord bot.
 
 *How to install the project locally, test it and deploy it online.*
 
-1. [**Requirements**](https://github.com/v0idsh/pingthing/wiki/Requirements)
-2. [**Discord bot setup**](https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup)
-3. Supabase setup
-4. Project setup & testing locally
-6. Vercel
+- [ ] [**Requirements**](https://github.com/v0idsh/pingthing/wiki/Requirements)
+- [ ] [**Discord bot setup**](https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup)
+- [ ] [**Supabase setup**](https://github.com/v0idsh/pingthing/wiki/Supabase-setup)
+- [ ] [**Project setup**](https://github.com/v0idsh/pingthing/wiki/Project-setup)
+- [ ] [**Vercel**](https://github.com/v0idsh/pingthing/wiki/Vercel)
 
 ## How it works
 
 *The bot's features, and how to customize it.*
 
-1. Dashboard
-2. Slash commands
+- [ ] [**Dashboard**](https://github.com/v0idsh/pingthing/wiki/Dashboard)
+- [ ] [**Slash commands**](https://github.com/v0idsh/pingthing/wiki/Slash-commands)
+<br>
