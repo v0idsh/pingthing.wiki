@@ -5,7 +5,7 @@
 
 ## General Information page
 
-In this page, you can edit the App's name, description, tags and icon. This is how your App will appear when people try to add it to their servers, or in the App Store.
+In this page, you can edit the App's name, description, tags and icon. This is how your App will appear when people try to add it to their servers, or in the App Store. Take note of the **Application ID** and the **Public Key** for your `.env` file.
 
 <div align="center">
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/1207f60e-7c96-4fcf-a20e-a3411380d53a">
@@ -13,13 +13,8 @@ In this page, you can edit the App's name, description, tags and icon. This is h
 </a>
 </div>
 
-> [!NOTE]
-> Take note of the **Application ID** and the **Public Key** for your `.env` file.
-
-
-
-
-Whenever you first deploy on Vercel, you'll need to add your **Interactions Endpoint URL** to this page so your Vercel app and discord can communicate.
+> [!IMPORTANT]
+> Whenever you first deploy on Vercel, you'll need to add your **Interactions Endpoint URL** to this page so your app and discord can communicate.
 
 ```ini
 # You'll have your URL once you have deployed on Vercel for the first time.
@@ -27,12 +22,11 @@ Whenever you first deploy on Vercel, you'll need to add your **Interactions Endp
 # It will look something similar to this:
 https://your-project-name.vercel.app/api/interactions
 ```
-> *Check [→ Vercel → Environment variables]() for more.*
-
 <div>
 <img alt="Interactions Endpoint URL" src="https://github.com/user-attachments/assets/4766661a-8419-4fb9-bbc9-d3ca4d5d53b2" />
 </div>
 
+> *Check [→ Vercel → Update Discord Interactions Endpoint](https://github.com/v0idsh/pingthing/wiki/Vercel#update-discord-interactions-endpoint) for more*
 
 ## Bot page
 
