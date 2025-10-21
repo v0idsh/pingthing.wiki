@@ -68,3 +68,5 @@ Populate your local `.env` file with this information.
 SUPABASE_URL= # this is the Project URL
 SUPABASE_SERVICE_ROLE_KEY= # get this from PROJECT SETTINGS -> API KEYS
 ```
+> *More in [→ Project setup → Set up environment variables](https://github.com/v0idsh/pingthing/wiki/Project-setup#3-set-up-environment-variables)*
+
