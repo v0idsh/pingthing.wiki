@@ -99,4 +99,4 @@ DISCORD_BOT_TOKEN=
 # Set your default Timezone here
 DISCORD_DEFAULT_TZ=Europe/Madrid # this is the default Timezone I'm using in my case
 ```
-
+> *More in [→ Project setup → Set up environment variables](https://github.com/v0idsh/pingthing/wiki/Project-setup#3-set-up-environment-variables)*
