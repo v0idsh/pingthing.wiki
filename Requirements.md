@@ -1,5 +1,3 @@
-# Requirements
-
 PingThing can be hosted and operated on the following platforms for free.
 
 * **Next.js**
