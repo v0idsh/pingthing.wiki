@@ -12,3 +12,4 @@
 
 - [ ] [**Dashboard**](https://github.com/v0idsh/pingthing/wiki/Dashboard)
 - [ ] [**Slash commands**](https://github.com/v0idsh/pingthing/wiki/Slash-commands)
+<br>
