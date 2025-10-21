@@ -65,12 +65,14 @@ In order to do that, we need to set the _**scopes**_ and select the necessary _*
 - [x] **bot**
 - [x] **applications.command**
 
+
 > **PERMISSIONS**
 - [x] **Send Messages**
 - [x] **Embed Links**
 - [x] **Attach Files**
 - [x] **Read Message History**
 - [x] **Use Slash Commands**
+
 
 <div  align="center">
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/f0929903-d163-4f2a-919c-428869de7c57">
@@ -83,7 +85,10 @@ In order to do that, we need to set the _**scopes**_ and select the necessary _*
 
 ## Environment Variables
 
-Collect all your Discord environment variables and write them into your `.env` file.
+Collect all your Discord environment variables and write them into your local `.env` file.
+
+*(Create a copy of [**.env.example**](https://github.com/v0idsh/pingthing/blob/main/.env.example) and populate it with your information)*
+
 ```ini
 # Copy the Public Key from the General Information page
 DISCORD_PUBLIC_KEY=
