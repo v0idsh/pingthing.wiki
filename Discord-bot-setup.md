@@ -25,8 +25,9 @@ Whenever you first deploy on Vercel, you'll need to add your **Interactions Endp
 # You'll have your URL once you have deployed on Vercel for the first time.
 # The link is your app link on Vercel + "/api/interactions"
 # It will look something similar to this:
-https://yourappname-alpha.vercel.app/api/interactions
+https://your-project-name.vercel.app/api/interactions
 ```
+> *Check [→ Vercel → Environment variables]() for more.*
 
 <div>
 <img alt="Interactions Endpoint URL" src="https://github.com/user-attachments/assets/4766661a-8419-4fb9-bbc9-d3ca4d5d53b2" />
