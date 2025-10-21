@@ -1,26 +1,14 @@
-# Home
+# [Home](https://github.com/v0idsh/pingthing/wiki/)
 
 # Installation
 
-1. [Requirements](https://github.com/v0idsh/pingthing/wiki/Requirements)
-1. [Discord bot setup](https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup)
-1. Supabase setup
-1. Project setup & testing locally
-1. Vercel
+- [ ] [**Requirements**](https://github.com/v0idsh/pingthing/wiki/Requirements)
+- [ ] [**Discord bot setup**](https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup)
+- [ ] [**Supabase setup**](https://github.com/v0idsh/pingthing/wiki/Supabase-setup)
+- [ ] [**Project setup**](https://github.com/v0idsh/pingthing/wiki/Project-setup)
+- [ ] [**Vercel**](https://github.com/v0idsh/pingthing/wiki/Vercel)
 
 # How it works
 
-- Dashboard
-- Slash commands
-
-<details>
-<summary><h2>Installation</h2></summary>
-<b><a href=""></a></b>
-<br>
-<b>1. <a href="https://github.com/v0idsh/pingthing/wiki/Requirements">Requirements</a></b>
-<br>
-<b>2. <a href="https://github.com/v0idsh/pingthing/wiki/Discord-bot-setup"></a>Discord bot setup</b>
-<br>
-<b>3. <a href="">Supabase setup</a></b>
-<br>
-</details>
+- [ ] [**Dashboard**](https://github.com/v0idsh/pingthing/wiki/Dashboard)
+- [ ] [**Slash commands**](https://github.com/v0idsh/pingthing/wiki/Slash-commands)
