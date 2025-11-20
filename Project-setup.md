@@ -61,7 +61,7 @@ npx tsx scripts/setup.ts
 ```
 
 ### 5. **Run the development server:**
-You can run the server locally to test it before deploying to Vercel.
+You can run the server locally to test it before deploying on Render or the hosting service of your choosing.
 ```bash
 pnpm dev
 
