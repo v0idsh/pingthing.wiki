@@ -14,4 +14,5 @@ Vercel deployment is easy and straightforward, since Vercel handles everything a
 </a>
 </div>
 
-After deploying, don't forget to add the **interactions endpoint URL** in your Discord Dev Portal. Check Discord Bot set up for more.
+> [!IMPORTANT]
+> After deploying, don't forget to add the **interactions endpoint URL** in your Discord Dev Portal. Check Discord Bot set up for more.
