@@ -13,6 +13,15 @@ In this page, you can edit the App's name, description, tags and icon. This is h
 </a>
 </div>
 
+Once you deploy on Render, Vercel or the hosting service of your choosing, you need to add the **API interactions endpoint** here. The url should be something like: `https://your-app-name.onrender.com/api/interactions`
+
+<div align="center">
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/182ac998-8677-4206-8c35-b6b267094ae9">
+<img width="500" alt="API interactions endpoint" src="https://github.com/user-attachments/assets/182ac998-8677-4206-8c35-b6b267094ae9" />
+</a>
+</div>
+
+
 ## Bot page
 
 Inside of the `Bot` tab you can change the main settings of your bot. Here you can change the bot name, and give it some drip. You can use the provided [**icon**](https://github.com/v0idsh/pingthing/blob/main/app/icon@500px.png) and [**banner**](https://github.com/v0idsh/pingthing/blob/main/app/banner@680x240.png) images inside of `./app`, or make your own with the dimensions specified by Discord.
