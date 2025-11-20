@@ -35,9 +35,8 @@ DISCORD_APP_ID=
 DISCORD_BOT_TOKEN=
 DISCORD_DEFAULT_TZ=Europe/Madrid # change to your default Timezone
 
-# Web service URL and port for hosting on Render
-SITE_URL=https://your-app-name.onrender.com
-PORT=10000
+# Web service URL once deployed
+SITE_URL=https://yourapp.vercel.app
 
 # Grab from your QStash
 QSTASH_URL=https://qstash.upstash.io
@@ -61,7 +60,7 @@ npx tsx scripts/setup.ts
 ```
 
 ### 5. **Run the development server:**
-You can run the server locally to test it before deploying on Render or the hosting service of your choosing.
+You can run the server locally to test it before deploying on Vercel or the hosting service of your choosing.
 ```bash
 pnpm dev
 
