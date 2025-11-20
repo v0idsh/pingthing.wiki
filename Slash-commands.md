@@ -1,5 +1,10 @@
 The bot allows you to create reminders that will be sent in a specific channel in your server.
 
+<div align="center>
+<a href="https://github.com/user-attachments/assets/ae232745-2a57-4498-b22e-c1de022e6ec6" target="_blank" rel="noopener">
+<img width="500" alt="Using PingThing with slash commands" src="https://github.com/user-attachments/assets/ae232745-2a57-4498-b22e-c1de022e6ec6" />
+</a></div>
+
 ## Creating reminders
 To create a reminder, run `/ping create` and attach the following parameters:
 
