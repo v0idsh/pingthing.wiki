@@ -30,15 +30,11 @@ Examples:
 ```
 
 ## List reminders
-To list all active reminders in the current server, run `/ping list`.
+To list all active reminders in the current server, run `/ping list`. The active reminders will be listed in the following format:
 
-This command will list the active reminders together with their details:
-- Index ID
-- Reminder message
-- Target channel
-- Next run time
-- Schedule type
-- Preview of 8 digits of the Supabase ID
+| Index ID | Reminder message | Target channel | Next run time    | Schedule type | 8-digit Preview of Supabase ID |
+|----------|------------------|----------------|------------------|---------------|--------------------------------|
+| 1        | PING PING PING   | #general       | Nov 29, 11:54 PM | (daily)       | 9eb11665                       |
 
 ## Delete reminders
 To delete a reminder, run `/ping delete` followed by its index ID from the above generated list. Upon deleting, you'll get a message with a confirmation.
