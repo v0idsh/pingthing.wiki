@@ -1,11 +1,17 @@
 The bot allows you to create reminders that will be sent in a specific channel in your server.
 
 <div align="center">
+<a href="https://github.com/user-attachments/assets/6da1f20d-5b6f-4882-b85d-f09e8dbbd40f" target="_blank" rel="noopener">
+<img alt="PING PING PING" src="https://github.com/user-attachments/assets/6da1f20d-5b6f-4882-b85d-f09e8dbbd40f" />
+</a></div>
+
+## Creating reminders
+
+<div align="center">
 <a href="https://github.com/user-attachments/assets/ae232745-2a57-4498-b22e-c1de022e6ec6" target="_blank" rel="noopener">
 <img width="500" alt="Using PingThing with slash commands" src="https://github.com/user-attachments/assets/ae232745-2a57-4498-b22e-c1de022e6ec6" />
 </a></div>
 
-## Creating reminders
 To create a reminder, run `/ping create` and attach the following required parameters:
 
 - `when`: When to send the reminder
@@ -17,10 +23,7 @@ To create a reminder, run `/ping create` and attach the following required param
 - `channel`: Which channel to send the reminder in
 
 You'll get both a message in the channel, and a toast notification.
-<div align="center">
-<a href="https://github.com/user-attachments/assets/6da1f20d-5b6f-4882-b85d-f09e8dbbd40f" target="_blank" rel="noopener">
-<img width="700" alt="PING PING PING" src="https://github.com/user-attachments/assets/6da1f20d-5b6f-4882-b85d-f09e8dbbd40f" />
-</a></div>
+
 
 Examples:
 ```
