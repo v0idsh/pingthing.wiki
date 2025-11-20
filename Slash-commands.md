@@ -1,37 +1,47 @@
 The bot allows you to create reminders that will be sent in a specific channel in your server.
 
-<div align="center>
+<div align="center">
 <a href="https://github.com/user-attachments/assets/ae232745-2a57-4498-b22e-c1de022e6ec6" target="_blank" rel="noopener">
 <img width="500" alt="Using PingThing with slash commands" src="https://github.com/user-attachments/assets/ae232745-2a57-4498-b22e-c1de022e6ec6" />
 </a></div>
 
 ## Creating reminders
-To create a reminder, run `/ping create` and attach the following parameters:
+To create a reminder, run `/ping create` and attach the following required parameters:
 
-- `when` *(required)*: When to send the reminder
-    - Format: ISO or `yyyy-mm-dd hh:mm`
-- `repeat` *(required)*: How often to repeat the reminder
+- `when`: When to send the reminder
+    - Use `yyyy-mm-dd hh:mm` or ISO for exact dates,
+    - or relative times *(in 5 minutes, tomorrow 9pm, saturday 10pm)*
+- `repeat`: How often to repeat the reminder
     - Options: `none`, `daily`, `weekly`, `monthly`
-- `message` *(required)*: The reminder content
-- `channel` *(required)*: Which channel to send the reminder in
+- `message`: The reminder content
+- `channel`: Which channel to send the reminder in
 
-Example:
+You'll get both a message in the channel, and a toast notification.
+<div align="center">
+<a href="https://github.com/user-attachments/assets/6da1f20d-5b6f-4882-b85d-f09e8dbbd40f" target="_blank" rel="noopener">
+<img width="700" alt="PING PING PING" src="https://github.com/user-attachments/assets/6da1f20d-5b6f-4882-b85d-f09e8dbbd40f" />
+</a></div>
+
+Examples:
 ```
-/ping create when:2025-10-22 20:00 repeat:daily message:Work out before going to bed! channel:#general
+/ping create when:saturday 10pm repeat:weekly message:Clean cat litter box! channel:#general
+/ping create when:2025-11-25 13:45 repeat:daily message:Work meeting channel:#work
+/ping create when:in 5 minutes repeat:none message:Turn off stove! channel:#general
 ```
 
 ## List reminders
 To list all active reminders in the current server, run `/ping list`.
 
 This command will list the active reminders together with their details:
+- Index ID
 - Reminder message
 - Target channel
 - Next run time
 - Schedule type
-- Reminder ID
+- Preview of 8 digits of the Supabase ID
 
 ## Delete reminders
-To delete a reminder, run `/ping delete` followed by its specific ID. You can get its ID from the list output.
+To delete a reminder, run `/ping delete` followed by its index ID from the above generated list. Upon deleting, you'll get a message with a confirmation.
 
 ## Customizing slash commands
 You can customize the slash commands however you want to before deploying the server.
