@@ -35,6 +35,10 @@ DISCORD_APP_ID=
 DISCORD_BOT_TOKEN=
 DISCORD_DEFAULT_TZ=Europe/Madrid # change to your default Timezone
 
+# Web service URL and port for hosting on Render
+SITE_URL=https://your-app-name.onrender.com
+PORT=10000
+
 # Grab from your QStash
 QSTASH_URL=https://qstash.upstash.io
 QSTASH_TOKEN=
