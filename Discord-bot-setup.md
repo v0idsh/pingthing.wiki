@@ -13,7 +13,7 @@ In this page, you can edit the App's name, description, tags and icon. This is h
 </a>
 </div>
 
-Once you deploy on Render, Vercel or the hosting service of your choosing, you need to add the **API interactions endpoint** here. The url should be something like: `https://your-app-name.onrender.com/api/interactions`
+Once you deploy on Vercel, Render or the hosting service of your choosing, you need to add the **API interactions endpoint URL** here. The URL should be something like: `https://yourapp.vercel.app/api/interactions`
 
 <div align="center">
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/182ac998-8677-4206-8c35-b6b267094ae9">
