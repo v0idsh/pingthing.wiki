@@ -48,7 +48,7 @@ To list all active reminders in the current server, run `/ping list`. The active
 To delete a reminder, run `/ping delete` followed by its index ID from the above generated list. Upon deleting, you'll get a message with a confirmation.
 
 ## Customizing slash commands
-You can customize the slash commands however you want to before deploying the server.
+You can customize the slash commands however you want before deploying the server.
 
 To customize the commands, edit [**./scripts/register-commands.ts**](https://github.com/v0idsh/pingthing/blob/main/scripts/register-commands.ts), which is where they are registered. You'll also need to update all `route.ts` files if you change many things.
 
