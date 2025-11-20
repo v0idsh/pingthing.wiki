@@ -36,6 +36,11 @@ To list all active reminders in the current server, run `/ping list`. The active
 |----------|------------------|----------------|------------------|---------------|--------------------------------|
 | 1        | PING PING PING   | #general       | Nov 29, 11:54 PM | (daily)       | 9eb11665                       |
 
+<div align="center">
+<a href="https://github.com/user-attachments/assets/afa8467a-3b41-4b2f-b665-a401827ba44b" target="_blank" rel="noopener">
+<img width="500" alt="List reminders" src="https://github.com/user-attachments/assets/afa8467a-3b41-4b2f-b665-a401827ba44b" />
+</a></div>
+
 ## Delete reminders
 To delete a reminder, run `/ping delete` followed by its index ID from the above generated list. Upon deleting, you'll get a message with a confirmation.
 
