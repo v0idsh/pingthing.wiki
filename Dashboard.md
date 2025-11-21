@@ -11,4 +11,5 @@ You can access a simple dashboard to see active reminders, change them, or creat
 <img width="400" alt="Dashboard" src="https://github.com/user-attachments/assets/7ced9911-bbb4-4e6e-8abd-0f9ec8d867ab" />
 </a></div>
 
-The dashboard allows you to create and delete existing reminders in a simple and more-or-less intuitive interface. You can modify the page's layout in (**/app/dashboard/page.tsx**)[https://github.com/v0idsh/pingthing/blob/main/app/dashboard/page.tsx].
+
+The dashboard allows you to create and delete existing reminders in a simple and more-or-less intuitive interface. You can modify the page's layout in [**/app/dashboard/page.tsx**](https://github.com/v0idsh/pingthing/blob/main/app/dashboard/page.tsx).
